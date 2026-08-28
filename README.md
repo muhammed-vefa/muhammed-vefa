@@ -2,7 +2,9 @@
 
 **Network Destek Uzmanı | Data Center & Ağ Altyapı Operasyonları**
 
-13 yılı aşkın saha tecrübemle, büyük ölçekli Bilişim Teknolojileri (IT) projelerinde ağ altyapıları, Veri Merkezi (Data Center) kurulumları ve donanım yapılandırma süreçlerinde görev almaktayım. Kocaeli Şehir Hastanesi gibi devasa projelerin IT altyapılarının sıfırdan kurularak devreye alınmasında uçtan uca kritik roller üstlendim.
+🔧 Network & IT Infrastructure Engineer | 13+ yıl saha tecrübesi
+🏥 Data Center & Ağ Altyapısı Uzmanı (Python & SQL)
+🐧 Linux Enthusiast | 🤖 AI Security & Cybersecurity öğreniyorum
 
 ### 🛠️ Uzmanlık Alanlarım & Teknolojiler
 
