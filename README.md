@@ -1,26 +1,31 @@
-# Merhaba, Ben Muhammed Vefa ARABACI 👋
+# 👨‍💻 Merhaba, Ben Muhammed Vefa ARABACI 👋
 
-**Network Destek Uzmanı | Data Center & Ağ Altyapı Operasyonları**
+**Network & IT Infrastructure Engineer | Linux Enthusiast | AI Security Explorer**
 
-🔧 Network & IT Infrastructure Engineer | 13+ yıl saha tecrübesi
-🏥 Data Center & Ağ Altyapısı Uzmanı (Python & SQL)
-🐧 Linux Enthusiast | 🤖 AI Security & Cybersecurity öğreniyorum
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-vefa-arabaci-b81a9a21a)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhammed-vefa)
+[![Mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammedvefa94@gmail.com)
+
+13 yılı aşkın saha tecrübemle, büyük ölçekli Bilişim Teknolojileri (IT) projelerinde ağ altyapıları, Veri Merkezi (Data Center) kurulumları ve donanım yapılandırma süreçlerinde görev almaktayım. Kocaeli Şehir Hastanesi gibi devasa projelerin IT altyapılarının sıfırdan kurularak devreye alınmasında kritik roller üstlendim. Son dönemde Linux sistemleri ve **AI Security (Yapay Zeka Güvenliği)** alanında kendimi geliştirmeye odaklanıyorum.
 
 ### 🛠️ Uzmanlık Alanlarım & Teknolojiler
 
-- **Ağ Altyapısı:** LAN/WAN Mimarileri, Switch Konfigürasyonları, Yapısal Kablolama
-- **Sistem & Sunucu:** Veri Merkezi (Data Center) Kurulumu, İşletim Sistemleri, Zayıf Akım Sistemleri
-- **Yönetim & Dağıtım:** Fog Project (İmaj Yönetimi), Samsung MagicINFO (Digital Signage), HBYS
-- **Saha Operasyonları:** AutoCAD ile Proje Okuma, IT Troubleshooting (Arıza Tespiti), Donanım Kurulumu
+- **Ağ ve Sistem Altyapısı:** LAN/WAN Mimarileri, Switch Konfigürasyonları, Veri Merkezi (Data Center) Kurulumu
+- **Linux & Açık Kaynak:** Fedora, Debian tabanlı sistemler, Zsh, Bash Scripting
+- **Yazılım & Otomasyon:** Python, SQL, Docker, Fog Project (İmaj Dağıtımı)
+- **Saha Operasyonları:** IT Troubleshooting, Zayıf Akım Sistemleri, AutoCAD Proje Okuma
 
-### 🚀 Sahada Neler Yapıyorum?
+### 🚀 Neler Yapıyorum?
+- 🏥 **Hastane IT Altyapıları:** Yüzlerce kabinetlik Data Center kurulumları ve binlerce ağ ucunun aktif edilmesi.
+- 🐧 **Linux Rehberleri:** Windows'tan Linux'a geçiş yapmak isteyenler için kapsamlı rehberler ve otomasyon betikleri hazırlıyorum (Bknz: [fedora-to-windows-guide](https://github.com/muhammed-vefa/fedora-to-windows-guide)).
+- 🤖 **Yapay Zeka ve Güvenlik:** LLM'lerin güvenliği, açık kaynak AI (Ollama), Antigravity ve siber güvenlik (OWASP) üzerine pratikler yapıyorum.
 
-- Aktif/pasif ağ ve donanım kurulumlarının operasyon yönetimini gerçekleştiriyorum.
-- Ağ mimarisine uygun olarak Switch cihazlarının fiziksel kurulumlarını ve yapılandırmalarını yapıyorum.
-- Çoklu cihazlarda ağ üzerinden eşzamanlı işletim sistemi dağıtımları (multicast) gerçekleştiriyorum.
-- Mimari AutoCAD projelerini okuyarak saha uygulamasının teknik çizimlerle %100 örtüşmesini sağlıyorum.
+### 📊 GitHub İstatistikleri
 
-### 📫 Bana Ulaşın
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=muhammed-vefa&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Vefa's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammed-vefa&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</div>
 
-- **LinkedIn:** [linkedin.com/in/muhammed-vefa-arabaci](https://www.linkedin.com/in/muhammed-vefa-arabaci-b81a9a21a)
-- **E-posta:** muhammedvefa94@gmail.com
+---
+💡 *“En iyi öğrenme yöntemi, ellerini kirletmektir.”* - Siber Güvenlik ve IT yolculuğum devam ediyor...
