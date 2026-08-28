@@ -1,31 +1,49 @@
-# 👨‍💻 Merhaba, Ben Muhammed Vefa ARABACI 👋
+<h1 align="center"> Selam, Ben Vefa! 👋 </h1>
+<h3 align="center"> Network Mühendisi | Linux Tutkunu | AI Security Çaylağı </h3>
 
-**Network & IT Infrastructure Engineer | Linux Enthusiast | AI Security Explorer**
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammed-vefa-arabaci-b81a9a21a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:muhammedvefa94@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/muhammed-vefa"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-vefa-arabaci-b81a9a21a)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhammed-vefa)
-[![Mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammedvefa94@gmail.com)
+---
 
-13 yılı aşkın saha tecrübemle, büyük ölçekli Bilişim Teknolojileri (IT) projelerinde ağ altyapıları, Veri Merkezi (Data Center) kurulumları ve donanım yapılandırma süreçlerinde görev almaktayım. Kocaeli Şehir Hastanesi gibi devasa projelerin IT altyapılarının sıfırdan kurularak devreye alınmasında kritik roller üstlendim. Son dönemde Linux sistemleri ve **AI Security (Yapay Zeka Güvenliği)** alanında kendimi geliştirmeye odaklanıyorum.
+### 👨‍💻 Hakkımda
+Klasik "13 yıllık saha tecrübesi" CV'sini bir kenara bırakalım! Özetle; yıllarımı devasa veri merkezlerinde (Data Center) kablolar arasında ve ağ altyapılarını ayağa kaldırarak geçirdim. Şimdilerde ise konfor alanından çıkıp **Linux terminalinin** derinliklerinde kayboluyor, **Yapay Zeka (AI)** ve **Siber Güvenlik** dünyasını keşfediyorum. 
 
-### 🛠️ Uzmanlık Alanlarım & Teknolojiler
+### ⚡ Nelerle Uğraşıyorum?
+- 🐧 **Açık Kaynak:** Windows'tan Linux'a geçiş sürecimi belgelediğim [fedora-to-windows-guide](https://github.com/muhammed-vefa/fedora-to-windows-guide) gibi topluluk rehberleri hazırlıyorum.
+- 🤖 **AI Security:** LLM güvenliği, yerel modeller (Ollama) ve Antigravity AI asistanı üzerine denemeler yapıyorum.
+- 🏥 **Gündüz İşim:** Hastane IT altyapılarının network ve sistem operasyonlarını yönetiyorum.
 
-- **Ağ ve Sistem Altyapısı:** LAN/WAN Mimarileri, Switch Konfigürasyonları, Veri Merkezi (Data Center) Kurulumu
-- **Linux & Açık Kaynak:** Fedora, Debian tabanlı sistemler, Zsh, Bash Scripting
-- **Yazılım & Otomasyon:** Python, SQL, Docker, Fog Project (İmaj Dağıtımı)
-- **Saha Operasyonları:** IT Troubleshooting, Zayıf Akım Sistemleri, AutoCAD Proje Okuma
+### 🛠️ Tech Stack & Araçlar
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=fedora&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+</p>
 
-### 🚀 Neler Yapıyorum?
-- 🏥 **Hastane IT Altyapıları:** Yüzlerce kabinetlik Data Center kurulumları ve binlerce ağ ucunun aktif edilmesi.
-- 🐧 **Linux Rehberleri:** Windows'tan Linux'a geçiş yapmak isteyenler için kapsamlı rehberler ve otomasyon betikleri hazırlıyorum (Bknz: [fedora-to-windows-guide](https://github.com/muhammed-vefa/fedora-to-windows-guide)).
-- 🤖 **Yapay Zeka ve Güvenlik:** LLM'lerin güvenliği, açık kaynak AI (Ollama), Antigravity ve siber güvenlik (OWASP) üzerine pratikler yapıyorum.
+### 📚 Şu Sıralar Neler Çalışıyorum? (Siber Güvenlik Yolculuğu)
+Siber güvenlik ve AI ufkumu genişletmek için harika kaynakları (*teşekkürler LuNiZz!*) rehber edindim:
+- 🚩 **OverTheWire (Bandit):** Linux komut satırını oyunlaştırılmış CTF'lerle pratik ediyorum.
+- 🕵️ **PortSwigger:** Web Security Academy ile zafiyet konseptlerini kavrıyorum.
+- 🧠 **Local AI:** Araştırma süreçlerimi NotebookLLM ve Cursor ile optimize ediyorum.
+
+---
 
 ### 📊 GitHub İstatistikleri
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammed-vefa&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Vefa's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammed-vefa&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=muhammed-vefa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Vefa's GitHub Stats" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammed-vefa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
----
-💡 *“En iyi öğrenme yöntemi, ellerini kirletmektir.”* - Siber Güvenlik ve IT yolculuğum devam ediyor...
+<br>
+<p align="center"><i>"En iyi öğrenme yöntemi, ellerini kirletmektir."</i></p>
