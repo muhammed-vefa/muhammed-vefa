@@ -39,10 +39,10 @@ Siber güvenlik ve AI ufkumu genişletmek için harika kaynakları (*teşekkürl
 ### 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammed-vefa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Vefa's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammed-vefa&theme=tokyonight" alt="Vefa's GitHub Stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammed-vefa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=muhammed-vefa&theme=tokyonight&hide_border=true" alt="Streak Stats" />
 </p>
 
 <br>
